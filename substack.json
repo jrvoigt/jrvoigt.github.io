@@ -1,7 +1,14 @@
 {
   "source": "https://jensrvoigt.substack.com/feed",
-  "fetched": "2026-08-26T06:00:07Z",
+  "fetched": "2027-01-02T12:32:03Z",
+  "checked": "2027-01-02T12:32:03Z",
   "items": [
+    {
+      "title": "2027: The Year of What, Exactly?",
+      "link": "https://jensrvoigt.substack.com/p/2027-the-year-of-what-exactly",
+      "pubDate": "2026-12-31T17:06:00Z",
+      "summary": "my expectations for the BPO industry"
+    },
     {
       "title": "Escaping the Commoditization Trap: How the BPO Industry Can Build a New Business Model in the Age of AI",
       "link": "https://jensrvoigt.substack.com/p/escaping-the-commoditization-trap",
@@ -25,13 +32,6 @@
       "link": "https://jensrvoigt.substack.com/p/the-illusion-of-rational-buying",
       "pubDate": "2026-04-27T14:01:32Z",
       "summary": "Why Clients Keep Choosing the Wrong BPO Model"
-    },
-    {
-      "title": "Asymmetry Part III: Value Doesn’t Scale Unless It’s Shared: Rethinking Distribution Across BPO Participants",
-      "link": "https://jensrvoigt.substack.com/p/asymmetry-part-iii-value-doesnt-scale",
-      "pubDate": "2026-04-12T08:22:47Z",
-      "summary": "From structural asymmetry to optimized value allocation"
     }
-  ],
-  "checked": "2026-12-28T14:42:43Z"
+  ]
 }
